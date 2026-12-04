@@ -1,0 +1,28 @@
+# .gitignore tells Git which files and folders it must NOT track or push.
+
+# ---- API KEYS & SECRETS ----
+# Keys, tokens, and passwords go in Secrets.swift, which is never committed.
+Secrets.swift
+
+# ---- FIREBASE CONFIGURATION ----
+# Says which Firebase project is yours. Keep a backup copy somewhere safe.
+GoogleService-Info.plist
+
+# ---- PERSONAL XCODE SETTINGS ----
+# Your own window layout, breakpoints, and open files. Everyone's differ.
+xcuserdata/
+*.xcuserstate
+
+# ---- BUILD OUTPUT ----
+# Rebuilt every time you build, and very large.
+build/
+DerivedData/
+
+# ---- SWIFT PACKAGE MANAGER ----
+# Downloaded package code and caches (Xcode re-downloads them).
+.build/
+.swiftpm/
+
+# ---- MACOS SYSTEM FILES ----
+# Finder creates these; they are not part of the project.
+.DS_Store
